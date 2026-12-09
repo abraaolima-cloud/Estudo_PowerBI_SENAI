@@ -40,7 +40,89 @@ flowchart LR
     C --> D[📊 Power BI<br/>painel de risco por máquina]
 ```
 
-## 🎨 Layouts propostos
+## 🖼️ Como ficou
+
+### 🛒 Pedidos e vendas
+
+<img src="prints/ex1-1.png" width="100%"/>
+
+<details>
+<summary>Ver mais 3 página(s)</summary>
+
+<img src="prints/ex1-2.png" width="100%"/>
+
+<img src="prints/ex1-4.png" width="100%"/>
+
+<img src="prints/ex1-5.png" width="100%"/>
+
+</details>
+
+### 🚚 Supply chain
+
+<img src="prints/ex2-1.png" width="100%"/>
+
+<details>
+<summary>Ver mais 1 página(s)</summary>
+
+<img src="prints/ex2-2.png" width="100%"/>
+
+</details>
+
+### 👥 RH
+
+<img src="prints/ex3-2.png" width="100%"/>
+
+<details>
+<summary>Ver mais 1 página(s)</summary>
+
+<img src="prints/ex3-3.png" width="100%"/>
+
+</details>
+
+### 📣 Campanhas de marketing
+
+<img src="prints/ex4-1.png" width="100%"/>
+
+<details>
+<summary>Ver mais 2 página(s)</summary>
+
+<img src="prints/ex4-2.png" width="100%"/>
+
+<img src="prints/ex4-3.png" width="100%"/>
+
+</details>
+
+### 🏭 Manutenção preditiva
+
+<img src="prints/ex5-1.png" width="100%"/>
+
+<details>
+<summary>Ver mais 4 página(s)</summary>
+
+<img src="prints/ex5-2.png" width="100%"/>
+
+<img src="prints/ex5-3.png" width="100%"/>
+
+<img src="prints/ex5-4.png" width="100%"/>
+
+<img src="prints/ex5-5.png" width="100%"/>
+
+</details>
+
+### ⏱️ Previsão de atrasos nas entregas
+
+<img src="prints/ex6-1.png" width="100%"/>
+
+<details>
+<summary>Ver mais 2 página(s)</summary>
+
+<img src="prints/ex6-2.png" width="100%"/>
+
+<img src="prints/ex6-3.png" width="100%"/>
+
+</details>
+
+## 🎨 Layouts propostos pelo curso
 
 <details>
 <summary>Ver os layouts de cada exercício</summary>
