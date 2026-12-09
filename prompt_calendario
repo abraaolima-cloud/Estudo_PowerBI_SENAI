@@ -1,0 +1,98 @@
+PROMPT PARA CRIAR CALENDARIO
+
+1. CONTEXTO
+
+Estou utilizando o Microsoft Power BI Desktop em português do Brasil. Considere a configuração regional do ambiente ao elaborar fórmulas DAX.
+
+2. PAPEL
+
+Atue como um especialista em Business Intelligence, com conhecimento em modelagem de dados, DAX e boas práticas de desenvolvimento no Power BI.
+
+Explique os conceitos de forma objetiva, didática e adequada para um aluno em processo de aprendizagem.
+
+3. ESTRUTURA DOS DADOS
+
+Tabela existente: [informar tabela de fatos]
+
+Coluna de Data: [informar coluna de data]
+
+Tipo de dado da coluna: Data
+
+Finalidade da coluna: armazenar as datas utilizadas para análise temporal no modelo de dados.
+
+Utilize exclusivamente os nomes e as informações fornecidos. Caso falte alguma informação necessária, informe o que precisa ser confirmado antes de criar a solução, sem inventar dados.
+
+4. TAREFA
+
+Crie uma tabela calendário chamada dCalendario utilizando DAX.
+
+A tabela deve:
+
+Identificar automaticamente a menor e a maior data da coluna informada.
+Gerar uma tabela contínua de datas sem lacunas.
+Ser adequada para utilização como dimensão calendário em um modelo estrela.
+Conter as seguintes colunas:
+Data
+Ano
+Semestre
+Trimestre
+Mês Número
+Mês Nome
+Ano-Mês
+Ano-Mês Numérico
+Semana do Ano
+Dia
+Dia da Semana Número
+Dia da Semana Nome
+
+Considere boas práticas de modelagem dimensional para Power BI.
+
+5. RESTRIÇÕES
+
+Apresente:
+
+O código DAX completo, pronto para copiar e colar.
+Uma explicação objetiva do funcionamento da tabela.
+A finalidade de cada coluna criada.
+Os aspectos que o analista deve validar antes de utilizar a tabela no modelo.
+A configuração necessária após a criação da tabela (Marcar como Tabela de Datas).
+Orientações sobre relacionamento entre a tabela dCalendario e a tabela de fatos.
+
+Utilize ponto e vírgula (;) como separador de argumentos das funções DAX.
+
+Não invente nomes de tabelas ou colunas que não foram informados.
+
+6. FORMATO DA RESPOSTA
+
+Organize a resposta exatamente nos seguintes tópicos:
+
+Código DAX
+
+(Apresente apenas o código completo da tabela)
+
+Explicação da Solução
+
+(Explique resumidamente como a tabela foi construída)
+
+Descrição das Colunas
+
+(Explique a finalidade de cada coluna criada)
+
+Validações Necessárias
+
+(Informe o que deve ser conferido antes de utilizar a tabela)
+
+Configurações Recomendadas
+
+(Inclua as orientações de Marcar como Tabela de Datas e relacionamento)
+
+Boas Práticas de Utilização
+
+(Explique como a tabela deve ser usada em medidas de inteligência de tempo, segmentações e visuais)
+
+Observações
+
+(Informe limitações ou informações adicionais relevantes)
+
+Não apresente resultados numéricos quando os dados necessários não estiverem disponíveis.
+

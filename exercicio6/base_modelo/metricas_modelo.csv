@@ -1,0 +1,10 @@
+﻿grupo;indicador;valor
+Qualidade;Entregas atrasadas na base (%);22
+Qualidade;Acerto geral (%);76
+Qualidade;Atrasos avisados pelo modelo (%);52
+Qualidade;Alertas que eram atrasos de verdade (%);45
+Qualidade;Poder de separar atrasos de não atrasos (AUC);75
+Matriz;Atrasos avisados corretamente;492
+Matriz;Atrasos que o modelo não avisou;460
+Matriz;Alertas falsos;591
+Matriz;Entregas no prazo sem alerta;2774

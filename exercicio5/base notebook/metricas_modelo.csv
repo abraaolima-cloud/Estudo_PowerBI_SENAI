@@ -1,0 +1,12 @@
+﻿grupo;indicador;valor
+Qualidade;Dias com falha à frente na base (%);4,6
+Qualidade;Acerto geral (%);96,0
+Qualidade;Dias com falha avisados pelo modelo (%);43,0
+Qualidade;Alertas que eram falha de verdade (%);42,0
+Qualidade;Poder de separar dias com falha (AUC);88,0
+Qualidade;Poder do detector de anomalias (AUC);72,0
+Qualidade;Limiar de menor custo (%);60,0
+Matriz;Dias de falha avisados corretamente;67,0
+Matriz;Dias de falha que o modelo não avisou;90,0
+Matriz;Alertas falsos;94,0
+Matriz;Sem falha e sem alerta;3899,0

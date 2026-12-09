@@ -1,0 +1,21 @@
+
+
+
+UNIR OS 5 DIAS 
+FAZER A PADRONIZAÇÃO DOS DADOS
+
+
+
+tabela calendario universal
+
+
+dCalendario = 
+ADDCOLUMNS(
+    CALENDAR(DATE(2024; 1; 1); DATE(2026; 12; 31));
+    "Ano"; YEAR([Date]);
+    "Mês Nº"; MONTH([Date]);
+    "Mês"; FORMAT([Date]; "mmmm");
+    "Ano-Mês"; FORMAT([Date]; "yyyy-mm");
+    "Início do Mês"; DATE(YEAR([Date]); MONTH([Date]); 1)
+)
+

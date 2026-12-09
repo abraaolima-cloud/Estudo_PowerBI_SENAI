@@ -1,0 +1,26 @@
+let
+
+ /***************************************************************************
+Reza Rad é um Diretor Regional da Microsoft, um Autor, Instrutor, Palestrante e Consultor.
+https://radacad.com/age-in-years-calculation-that-works-for-leap-year-in-power-bi-using-power-query/
+ // Função para calcular idade em anos completos
+    ****************************************************************************/
+
+   
+    CalcularIdade = (DataNascimento as date) as number =>
+    let
+        Hoje = Date.From(DateTime.LocalNow()),
+        // Retorna -1 se data de nascimento for no futuro
+        NascimentoNoFuturo = DataNascimento > Hoje,
+        AnoNascimento = Date.Year(DataNascimento),
+        AnoAtual = Date.Year(Hoje),
+        JaFezAniversario = 
+            if Date.Month(Hoje) > Date.Month(DataNascimento) 
+                or (Date.Month(Hoje) = Date.Month(DataNascimento) and Date.Day(Hoje) >= Date.Day(DataNascimento))
+            then 0 
+            else 1,
+        Idade = AnoAtual - AnoNascimento - JaFezAniversario
+    in
+        if NascimentoNoFuturo then -1 else Idade
+in
+    CalcularIdade
